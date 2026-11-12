@@ -38,4 +38,4 @@ options:
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=henrygambles/TwitterFeed&type=Date)](https://star-history.com/#henrygambles/TwitterFeed&Date)
+![Star history](.github/star-history.svg)
