@@ -35,3 +35,7 @@ options:
 ```
 
 ![twitter-demo](https://user-images.githubusercontent.com/47319147/202789433-1a204f2c-2e6a-4c58-ace1-32f3d0dccffc.gif)
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=henrygambles/TwitterFeed&type=Date)](https://star-history.com/#henrygambles/TwitterFeed&Date)
